@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://media.licdn.com/dms/image/v2/D4D16AQGhJDmcFCFYUg/profile-displaybackgroundimage-shrink_350_1400/profile-displaybackgroundimage-shrink_350_1400/0/1674040370607?e=1785369600&v=beta&t=LVfZHSIUOEnLE_3Tnk3sNcPXaAUafkK0TSfAuaBZpjE" width="100%"/>
-
 <a href="https://portfolio-2025-six-delta.vercel.app">
   <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
