@@ -1,5 +1,4 @@
 {
- "sample": true,
  "login": "Gasyh3",
  "followers": 7,
  "public_repos": 39,
@@ -66,24 +65,8 @@
    "size": 360
   }
  ],
- "total_contributions": 34,
+ "total_contributions": 37,
  "calendar": [
-  {
-   "date": "2025-12-07",
-   "count": 0
-  },
-  {
-   "date": "2025-12-08",
-   "count": 0
-  },
-  {
-   "date": "2025-12-09",
-   "count": 0
-  },
-  {
-   "date": "2025-12-10",
-   "count": 0
-  },
   {
    "date": "2025-12-11",
    "count": 0
@@ -1546,7 +1529,7 @@
   },
   {
    "date": "2026-12-11",
-   "count": 0
+   "count": 3
   }
  ]
 }
