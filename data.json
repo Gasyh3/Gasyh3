@@ -1,28 +1,32 @@
 {
  "login": "Gasyh3",
  "followers": 7,
- "public_repos": 41,
+ "public_repos": 42,
  "stars": 2,
  "languages": [
   {
    "name": "JavaScript",
-   "size": 2607889
+   "size": 2616814
   },
   {
    "name": "HTML",
-   "size": 2054952
+   "size": 2055275
   },
   {
    "name": "TypeScript",
-   "size": 793231
-  },
-  {
-   "name": "CSS",
-   "size": 166193
+   "size": 897150
   },
   {
    "name": "Python",
-   "size": 121773
+   "size": 168869
+  },
+  {
+   "name": "CSS",
+   "size": 166826
+  },
+  {
+   "name": "Shell",
+   "size": 101492
   },
   {
    "name": "SCSS",
@@ -33,10 +37,6 @@
    "size": 68455
   },
   {
-   "name": "Shell",
-   "size": 67724
-  },
-  {
    "name": "Java",
    "size": 46258
   },
@@ -45,27 +45,27 @@
    "size": 46143
   },
   {
+   "name": "Dockerfile",
+   "size": 6228
+  },
+  {
    "name": "Hack",
    "size": 2824
+  },
+  {
+   "name": "Makefile",
+   "size": 2393
   },
   {
    "name": "PLpgSQL",
    "size": 2370
   },
   {
-   "name": "Dockerfile",
-   "size": 1277
-  },
-  {
    "name": "Mako",
    "size": 467
-  },
-  {
-   "name": "Makefile",
-   "size": 360
   }
  ],
- "total_contributions": 41,
+ "total_contributions": 50,
  "calendar": [
   {
    "date": "2025-12-14",
@@ -957,7 +957,7 @@
   },
   {
    "date": "2026-07-24",
-   "count": 0
+   "count": 8
   },
   {
    "date": "2026-07-25",
@@ -1525,7 +1525,11 @@
   },
   {
    "date": "2026-12-13",
-   "count": 1
+   "count": 2
+  },
+  {
+   "date": "2026-12-14",
+   "count": 0
   }
  ]
 }
