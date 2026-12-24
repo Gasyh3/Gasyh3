@@ -6,27 +6,27 @@
  "languages": [
   {
    "name": "JavaScript",
-   "size": 2616814
+   "size": 2636835
   },
   {
    "name": "HTML",
-   "size": 2055275
+   "size": 2055611
   },
   {
    "name": "TypeScript",
-   "size": 897150
+   "size": 1282788
   },
   {
    "name": "Python",
-   "size": 168869
+   "size": 1031449
   },
   {
    "name": "CSS",
-   "size": 166826
+   "size": 168271
   },
   {
    "name": "Shell",
-   "size": 101492
+   "size": 128429
   },
   {
    "name": "SCSS",
@@ -65,12 +65,8 @@
    "size": 467
   }
  ],
- "total_contributions": 52,
+ "total_contributions": 84,
  "calendar": [
-  {
-   "date": "2025-12-23",
-   "count": 0
-  },
   {
    "date": "2025-12-24",
    "count": 0
@@ -1489,19 +1485,19 @@
   },
   {
    "date": "2026-12-13",
-   "count": 2
+   "count": 3
   },
   {
    "date": "2026-12-14",
-   "count": 0
+   "count": 3
   },
   {
    "date": "2026-12-15",
-   "count": 0
+   "count": 5
   },
   {
    "date": "2026-12-16",
-   "count": 0
+   "count": 2
   },
   {
    "date": "2026-12-17",
@@ -1521,14 +1517,18 @@
   },
   {
    "date": "2026-12-21",
-   "count": 0
+   "count": 1
   },
   {
    "date": "2026-12-22",
-   "count": 2
+   "count": 13
   },
   {
    "date": "2026-12-23",
+   "count": 9
+  },
+  {
+   "date": "2026-12-24",
    "count": 0
   }
  ]
