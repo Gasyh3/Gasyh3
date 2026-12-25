@@ -6,7 +6,7 @@
  "languages": [
   {
    "name": "JavaScript",
-   "size": 2636835
+   "size": 2645650
   },
   {
    "name": "HTML",
@@ -14,7 +14,7 @@
   },
   {
    "name": "TypeScript",
-   "size": 1282788
+   "size": 1261793
   },
   {
    "name": "Python",
@@ -22,7 +22,7 @@
   },
   {
    "name": "CSS",
-   "size": 168271
+   "size": 184023
   },
   {
    "name": "Shell",
@@ -46,7 +46,7 @@
   },
   {
    "name": "Dockerfile",
-   "size": 6228
+   "size": 6241
   },
   {
    "name": "Hack",
@@ -54,7 +54,7 @@
   },
   {
    "name": "Makefile",
-   "size": 2393
+   "size": 2406
   },
   {
    "name": "PLpgSQL",
@@ -65,12 +65,8 @@
    "size": 467
   }
  ],
- "total_contributions": 84,
+ "total_contributions": 95,
  "calendar": [
-  {
-   "date": "2025-12-24",
-   "count": 0
-  },
   {
    "date": "2025-12-25",
    "count": 0
@@ -1529,6 +1525,10 @@
   },
   {
    "date": "2026-12-24",
+   "count": 11
+  },
+  {
+   "date": "2026-12-25",
    "count": 0
   }
  ]
